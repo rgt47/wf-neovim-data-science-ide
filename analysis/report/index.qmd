@@ -192,10 +192,6 @@ errors or have better approaches, please let me know.
 drawers, one drawer pulled open to reveal a single well-organized
 tool inside, on a workbench.](media/images/ambiance1.jpg){.img-fluid height=3.5in}
 
-*A rewrite is also an inventory: deciding what still earns
-its place in the toolbox and what has been quietly
-superseded.*
-
 # Prerequisites and Setup
 
 This guide assumes a macOS environment with Homebrew
@@ -547,10 +543,6 @@ over time.
 
 ![A pianist's hand resting on a keyboard, captured mid-motion with
 slight blur on the fingers.](media/images/ambiance2.jpg){.img-fluid height=3.5in}
-
-*A well-configured development environment reduces
-cognitive overhead and allows sustained focus on the
-analytical task.*
 
 # Native LSP Setup
 
@@ -926,10 +918,6 @@ Python kernel rather than a headless load check.
 
 ![UCSD Geisel Library at
 dusk](media/images/ambiance3.jpg){.img-fluid height=3.5in}
-
-*The pursuit of an efficient development environment
-parallels the broader scholarly commitment to refining
-one's tools and methods.*
 
 # Fuzzy Finding with Telescope
 
